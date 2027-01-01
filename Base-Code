@@ -1382,11 +1382,12 @@ fieldset fieldset {
 }
 
 .filters fieldset {
-  background: url("https://64.media.tumblr.com/22a8166d60bf7d1e24184ac5991248b0/c5084503a09efd46-d0/s250x400/6500093e929de0eb8b5180c32bcd2af49b12cbf3.png") transparent;
-  background-size: 80px auto;
-  background-position-x: right;
-  background-position-y: top;
-  background-repeat: no-repeat;
+  background-image: url("https://64.media.tumblr.com/22a8166d60bf7d1e24184ac5991248b0/c5084503a09efd46-d0/s250x400/6500093e929de0eb8b5180c32bcd2af49b12cbf3.png"),
+    url("https://64.media.tumblr.com/e83fa30d0bbaa4b0858c8a0c21e7d512/c5084503a09efd46-e9/s250x400/1d3263b390990f2526229e696ad6cf21dd49f6db.png") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: right top, left bottom !important;
+  background-size: 80px auto, 80px auto !important;
+  background-color: transparent;
   border: none;
 }
 
