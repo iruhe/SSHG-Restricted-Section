@@ -839,7 +839,9 @@ li.skins.picture.blurb.group .header.module {
 }
 
 li.skins.picture.blurb.group,
-li.skins.own.picture.blurb.group {
+li.skins.own.picture.blurb.group,
+li.collection.picture.blurb.group,
+li.tagset.picture.blurb.group {
   background: #f4eee2;
   background-image: none;
 }
